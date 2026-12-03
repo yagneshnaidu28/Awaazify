@@ -1,0 +1,12 @@
+[2026-12-03 20:46:20] To: +916352485573      # only used as a label in responses.txt | Status: answered | Via: voice
+Question: What are you doing now?
+Answer: I am working
+Confidence: 0.978
+------------------------------------------------------------
+[2026-12-03 20:53:24] hello
+[2026-12-03 20:53:39] how are you
+[2026-12-03 20:53:46] kya chal rahe hain
+[2026-12-03 20:53:54] em chestunnaru
+[2026-12-03 20:54:02] Meerut tinnara
+[2026-12-03 20:54:09] jabil
+[2026-12-03 20:54:27] chinnara
